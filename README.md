@@ -171,7 +171,7 @@ While this is a personal portfolio, feedback and suggestions are welcome:
 ### Connect with me:
 - **GitHub**: [github.com/zccott](https://github.com/zccott)
 - **LinkedIn**: [linkedin.com/in/zccott](https://linkedin.com/in/zccott)
-- **Email**: zzccott@gmail.com
+- **Email**: rahulap.js@gmail.com
 - **Twitter**: [@zccott](https://x.com/zccott)
 
 
