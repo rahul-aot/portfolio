@@ -48,9 +48,9 @@ export const devProfile = {
       },
       {
         label: "Email",
-        value: "zzccott@gmail.com",
+        value: "rahulap.js@gmail.com",
         icon: "lucide:mail",
-        link: "mailto:zzccott@gmail.com",
+        link: "mailto:rahulap.js@gmail.com",
       },
       {
         label: "Degree",
